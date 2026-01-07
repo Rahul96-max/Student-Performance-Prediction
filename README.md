@@ -158,9 +158,4 @@ Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQL
 👤 Author
 ---------
 
-**Rahul Santosh Jagtap**Computer Science Engineering (Artificial Intelligence)Aspiring Machine Learning Engineer
-
-📄 Resume-Ready Description
----------------------------
-
-> Built and deployed an end-to-end Machine Learning project to predict student academic performance using Python, scikit-learn, and Streamlit, including data preprocessing, model training, evaluation, and web-based deployment.
+**Rahul Santosh Jagtap**Computer Science Engineering (Artificial Intelligence)Aspiring Machine Learning Engineer.
